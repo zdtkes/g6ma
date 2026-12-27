@@ -1,0 +1,10 @@
+{
+  "name": "六年級數學段考自主練習平台",
+  "short_name": "數學段考複習",
+  "description": "115上南一國小六年級數學（第5～8單元）iPad自主練習與進度查看平台",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#FAF7F2",
+  "theme_color": "#C05621",
+  "lang": "zh-Hant-TW"
+}
